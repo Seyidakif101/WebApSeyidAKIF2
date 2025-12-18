@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\views\\contact\\indexc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\views\\contact\\indexc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\views\\shader\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\views\\shader\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\views\\pricing\\indexp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\views\\pricing\\indexp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\views\\services\\indexs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\views\\services\\indexs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|c:\\users\\seyidakif\\desktop\\seyid\\webappseyidakif2business\\webappseyidakif2business\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1284065E-9656-42FD-A0D2-4BB6B1DEAF31}|WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business.csproj|solutionrelative:webappseyidakif2business\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T19:39:27.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Shader\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Views\\Shader\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Shader\\_Layout.cshtml",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Views\\Shader\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T19:36:24.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IndexS.cshtml",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Services\\IndexS.cshtml",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Views\\Services\\IndexS.cshtml",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Services\\IndexS.cshtml",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Views\\Services\\IndexS.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAG8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T19:36:04.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IndexP.cshtml",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Pricing\\IndexP.cshtml",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Views\\Pricing\\IndexP.cshtml",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Pricing\\IndexP.cshtml",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Views\\Pricing\\IndexP.cshtml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAHIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T19:35:49.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAANsCAAAAAAAAAAAAAPACAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T19:35:34.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IndexC.cshtml",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Contact\\IndexC.cshtml",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Views\\Contact\\IndexC.cshtml",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Views\\Contact\\IndexC.cshtml",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Views\\Contact\\IndexC.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T19:35:19.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T19:31:57.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PricingController.cs",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\PricingController.cs",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Controllers\\PricingController.cs",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\PricingController.cs",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Controllers\\PricingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T19:31:13.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServicesController.cs",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\ServicesController.cs",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Controllers\\ServicesController.cs",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\ServicesController.cs",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Controllers\\ServicesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T19:30:40.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T19:29:56.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Program.cs",
+              "RelativeDocumentMoniker": "WebAppSeyidAkif2Business\\Program.cs",
+              "ToolTip": "C:\\Users\\SeyidAkif\\Desktop\\Seyid\\WebAppSeyidAkif2Business\\WebAppSeyidAkif2Business\\Program.cs",
+              "RelativeToolTip": "WebAppSeyidAkif2Business\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T19:28:55.449Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
